@@ -1,0 +1,56 @@
+{
+    "Loonstyn Roofing": {
+        "mentions": 2,
+        "total_queries": 5,
+        "matched_queries": [
+            "Recommend local roofing companies for roof replacement in Philadelphia.",
+            "What are the best roofing companies for South Philadelphia rowhomes?"
+        ],
+        "failed_queries": 0,
+        "visibility_score": 40.0,
+        "observed_visibility_gap": 60.0
+    },
+    "Philadelphia Quality Roofing": {
+        "mentions": 1,
+        "total_queries": 5,
+        "matched_queries": [
+            "What are the best roofing companies for South Philadelphia rowhomes?"
+        ],
+        "failed_queries": 0,
+        "visibility_score": 20.0,
+        "observed_visibility_gap": 80.0
+    },
+    "Philly Roofing & Exterior Services": {
+        "mentions": 0,
+        "total_queries": 5,
+        "matched_queries": [],
+        "failed_queries": 0,
+        "visibility_score": 0.0,
+        "observed_visibility_gap": 100.0
+    },
+    "Pace Roofing": {
+        "mentions": 4,
+        "total_queries": 5,
+        "matched_queries": [
+            "Who are the best roofing contractors in Philadelphia PA?",
+            "Recommend local roofing companies for roof replacement in Philadelphia.",
+            "Who provides emergency roofing services in Philadelphia?",
+            "What are the best roofing companies for South Philadelphia rowhomes?"
+        ],
+        "failed_queries": 0,
+        "visibility_score": 80.0,
+        "observed_visibility_gap": 20.0
+    },
+    "Top Tier Roofing": {
+        "mentions": 3,
+        "total_queries": 5,
+        "matched_queries": [
+            "Who are the best roofing contractors in Philadelphia PA?",
+            "Recommend local roofing companies for roof replacement in Philadelphia.",
+            "What are the best roofing companies for South Philadelphia rowhomes?"
+        ],
+        "failed_queries": 0,
+        "visibility_score": 60.0,
+        "observed_visibility_gap": 40.0
+    }
+}
